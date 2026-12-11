@@ -1,6 +1,6 @@
 # OmniCal3D design document
 
-Dec 11, 2026 · @Muskan Suman
+Dec 11, 2026 · 
 
 ## 1. Overview
 
