@@ -1,0 +1,76 @@
+{
+  "experiment": "exp09_visual_slam",
+  "generated": "2026-12-11 02:05:50",
+  "vo_ba": [
+    {
+      "pixel_noise": 0.5,
+      "frames": 60,
+      "landmarks_mapped": 1331,
+      "trajectory_length_m": 12.690336892163709,
+      "ATE_vo_m": 0.055223466631767165,
+      "ATE_ba_m": 0.0005191735026623422,
+      "RPE_rot_vo_deg": 0.24710142469571988,
+      "RPE_rot_ba_deg": 0.007199459725795131,
+      "RPE_trans_vo_m": 0.03596543305946618,
+      "RPE_trans_ba_m": 0.0006866558977099117,
+      "BA_inlier_reproj_rmse_px": 0.7067610437655042,
+      "BA_iterations": 15,
+      "vo_runtime_s": 12.627778486999887,
+      "ba_runtime_s": 2.1347345650001444
+    },
+    {
+      "pixel_noise": 1.0,
+      "frames": 60,
+      "landmarks_mapped": 1284,
+      "trajectory_length_m": 12.690336892163709,
+      "ATE_vo_m": 0.09989713376239141,
+      "ATE_ba_m": 0.0014953623522738222,
+      "RPE_rot_vo_deg": 0.5501726895270099,
+      "RPE_rot_ba_deg": 0.018948399505076683,
+      "RPE_trans_vo_m": 0.10168927944352815,
+      "RPE_trans_ba_m": 0.0022460847077218796,
+      "BA_inlier_reproj_rmse_px": 1.4403419421652481,
+      "BA_iterations": 9,
+      "vo_runtime_s": 19.37153820399999,
+      "ba_runtime_s": 1.2835336009998173
+    }
+  ],
+  "pose_graph": [
+    {
+      "odometry_rot_noise_deg": 0.25,
+      "odometry_trans_noise_m": 0.02,
+      "position_rmse_before_m": 0.21452943397649324,
+      "position_rmse_after_m": 0.21244111178795494,
+      "end_point_drift_before_m": 0.33746208754642293,
+      "chi2_before": 316.99643596834017,
+      "chi2_after": 0.9605336189695998,
+      "dof": 6,
+      "iterations": 5,
+      "runtime_s": 0.529925060000096
+    },
+    {
+      "odometry_rot_noise_deg": 0.5,
+      "odometry_trans_noise_m": 0.02,
+      "position_rmse_before_m": 0.8259929071727103,
+      "position_rmse_after_m": 0.46943169433282916,
+      "end_point_drift_before_m": 1.6375023639478414,
+      "chi2_before": 7322.325889149794,
+      "chi2_after": 6.237123842406244,
+      "dof": 6,
+      "iterations": 6,
+      "runtime_s": 0.6309698899999603
+    },
+    {
+      "odometry_rot_noise_deg": 1.0,
+      "odometry_trans_noise_m": 0.02,
+      "position_rmse_before_m": 0.3491014956547712,
+      "position_rmse_after_m": 0.2268984610740316,
+      "end_point_drift_before_m": 0.733329079395773,
+      "chi2_before": 1396.381558175116,
+      "chi2_after": 0.900933943073941,
+      "dof": 6,
+      "iterations": 7,
+      "runtime_s": 0.6920739110000795
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Hand-eye calibration (Module 5)
+configuration: eye_in_hand   # eye_in_hand | eye_to_hand
+method: park_martin          # tsai_lenz | park_martin | horaud | daniilidis
+nonlinear_refinement: true
+min_stations: 12
+min_rotation_spread_deg: 30  # motion diversity matters most; see results section 6

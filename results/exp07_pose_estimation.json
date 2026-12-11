@@ -1,0 +1,265 @@
+{
+  "experiment": "exp07_pose_estimation",
+  "generated": "2026-12-11 02:05:05",
+  "noise_sweep_n20": [
+    {
+      "sigma_px": 0.0,
+      "DLT (ours)": {
+        "rot_deg_median": 0.0,
+        "trans_mm_median": 1.5552877084037728e-12,
+        "ms": 0.19372949986973254
+      },
+      "EPnP (ours)": {
+        "rot_deg_median": 0.0,
+        "trans_mm_median": 2.9506869355996144e-12,
+        "ms": 0.9114040001350077
+      },
+      "EPnP + GN (ours)": {
+        "rot_deg_median": 0.0,
+        "trans_mm_median": 2.2381630525411994e-13,
+        "ms": 0.9433999998691434
+      },
+      "OpenCV EPnP": {
+        "rot_deg_median": 0.0,
+        "trans_mm_median": 8.702168078464269e-13,
+        "ms": 0.09450249990550219
+      },
+      "OpenCV ITERATIVE": {
+        "rot_deg_median": 0.0,
+        "trans_mm_median": 2.2207170832518412e-13,
+        "ms": 0.10906050010817125
+      }
+    },
+    {
+      "sigma_px": 0.5,
+      "DLT (ours)": {
+        "rot_deg_median": 0.8243964984731198,
+        "trans_mm_median": 5.858206791641268,
+        "ms": 0.19381750007596565
+      },
+      "EPnP (ours)": {
+        "rot_deg_median": 0.16435233088687443,
+        "trans_mm_median": 1.6556573251212499,
+        "ms": 0.8983249999801046
+      },
+      "EPnP + GN (ours)": {
+        "rot_deg_median": 0.15182055930818714,
+        "trans_mm_median": 1.3312247314768606,
+        "ms": 1.1328905002301326
+      },
+      "OpenCV EPnP": {
+        "rot_deg_median": 0.15601330465119295,
+        "trans_mm_median": 1.2396280842119094,
+        "ms": 0.08863250013746438
+      },
+      "OpenCV ITERATIVE": {
+        "rot_deg_median": 0.15181435078236755,
+        "trans_mm_median": 1.3311771778704065,
+        "ms": 0.1312745000632276
+      }
+    },
+    {
+      "sigma_px": 1.0,
+      "DLT (ours)": {
+        "rot_deg_median": 1.2478854294364141,
+        "trans_mm_median": 9.529214584964285,
+        "ms": 0.19415150018176064
+      },
+      "EPnP (ours)": {
+        "rot_deg_median": 0.3076319019971264,
+        "trans_mm_median": 2.222312503875716,
+        "ms": 0.8974420002232364
+      },
+      "EPnP + GN (ours)": {
+        "rot_deg_median": 0.29859703008749156,
+        "trans_mm_median": 2.0968741276291185,
+        "ms": 1.14904299994123
+      },
+      "OpenCV EPnP": {
+        "rot_deg_median": 0.30369221434250065,
+        "trans_mm_median": 2.1662735566692364,
+        "ms": 0.08732450010029424
+      },
+      "OpenCV ITERATIVE": {
+        "rot_deg_median": 0.2985992826855798,
+        "trans_mm_median": 2.096772228258945,
+        "ms": 0.13120750008965842
+      }
+    },
+    {
+      "sigma_px": 2.0,
+      "DLT (ours)": {
+        "rot_deg_median": 2.816930904469668,
+        "trans_mm_median": 26.521671537156745,
+        "ms": 0.19483699975353375
+      },
+      "EPnP (ours)": {
+        "rot_deg_median": 0.5792928225033818,
+        "trans_mm_median": 3.8291484685077806,
+        "ms": 0.898434499731593
+      },
+      "EPnP + GN (ours)": {
+        "rot_deg_median": 0.5925239152313827,
+        "trans_mm_median": 3.3077646394848186,
+        "ms": 1.1801919997651567
+      },
+      "OpenCV EPnP": {
+        "rot_deg_median": 0.6767425878581144,
+        "trans_mm_median": 4.328392851257396,
+        "ms": 0.08963849995780038
+      },
+      "OpenCV ITERATIVE": {
+        "rot_deg_median": 0.5922883370273565,
+        "trans_mm_median": 3.3077826353373414,
+        "ms": 0.1485529999172286
+      }
+    },
+    {
+      "sigma_px": 4.0,
+      "DLT (ours)": {
+        "rot_deg_median": 6.956686149134391,
+        "trans_mm_median": 52.60776249413932,
+        "ms": 0.18077799995808164
+      },
+      "EPnP (ours)": {
+        "rot_deg_median": 1.4712608135058836,
+        "trans_mm_median": 12.522215499975168,
+        "ms": 0.8845729998938623
+      },
+      "EPnP + GN (ours)": {
+        "rot_deg_median": 1.2407928167515356,
+        "trans_mm_median": 10.084132671235484,
+        "ms": 1.1953200003063102
+      },
+      "OpenCV EPnP": {
+        "rot_deg_median": 1.3312210153097872,
+        "trans_mm_median": 11.116467639351798,
+        "ms": 0.07840450007279287
+      },
+      "OpenCV ITERATIVE": {
+        "rot_deg_median": 1.240766534730787,
+        "trans_mm_median": 10.501755461396284,
+        "ms": 0.15588399992338964
+      }
+    }
+  ],
+  "points_sweep_1px": [
+    {
+      "n_points": 6,
+      "EPnP (ours)": 0.8474075550130561,
+      "EPnP + GN (ours)": 0.7341122075405541,
+      "OpenCV EPnP": 0.7325578136509805,
+      "OpenCV ITERATIVE": 0.7381582835837264
+    },
+    {
+      "n_points": 10,
+      "EPnP (ours)": 0.5401349555456165,
+      "EPnP + GN (ours)": 0.4323712908332341,
+      "OpenCV EPnP": 0.47671743589781346,
+      "OpenCV ITERATIVE": 0.432358000100898
+    },
+    {
+      "n_points": 20,
+      "EPnP (ours)": 0.28986457993224357,
+      "EPnP + GN (ours)": 0.29560836817454716,
+      "OpenCV EPnP": 0.3388127474023124,
+      "OpenCV ITERATIVE": 0.29558274757726755
+    },
+    {
+      "n_points": 50,
+      "EPnP (ours)": 0.19933972557973723,
+      "EPnP + GN (ours)": 0.18525312723460374,
+      "OpenCV EPnP": 0.20536807399188617,
+      "OpenCV ITERATIVE": 0.18525448926891472
+    },
+    {
+      "n_points": 100,
+      "EPnP (ours)": 0.1429887430962559,
+      "EPnP + GN (ours)": 0.12249422384268173,
+      "OpenCV EPnP": 0.14087348965932764,
+      "OpenCV ITERATIVE": 0.1224950567878034
+    },
+    {
+      "n_points": 200,
+      "EPnP (ours)": 0.10682769699816655,
+      "EPnP + GN (ours)": 0.0927575951418741,
+      "OpenCV EPnP": 0.09591653439828085,
+      "OpenCV ITERATIVE": 0.09275769120309016
+    }
+  ],
+  "ransac_outliers": [
+    {
+      "outlier_ratio": 0.1,
+      "ours_rot_deg_median": 0.10223763114925181,
+      "ours_trans_mm_median": 1.0910472686746822,
+      "ours_success_rate": 1.0,
+      "opencv_rot_deg_median": 0.1062839852486603,
+      "opencv_trans_mm_median": 1.0779138357091835,
+      "opencv_success_rate": 1.0,
+      "ours_ms": 9.24448649993792,
+      "opencv_ms": 0.3913559999091376
+    },
+    {
+      "outlier_ratio": 0.3,
+      "ours_rot_deg_median": 0.11313226198867773,
+      "ours_trans_mm_median": 0.9766201184390509,
+      "ours_success_rate": 1.0,
+      "opencv_rot_deg_median": 0.11827940530458395,
+      "opencv_trans_mm_median": 0.9766141571796229,
+      "opencv_success_rate": 1.0,
+      "ours_ms": 35.41073300016251,
+      "opencv_ms": 1.1939534997509327
+    },
+    {
+      "outlier_ratio": 0.5,
+      "ours_rot_deg_median": 0.14554157386159666,
+      "ours_trans_mm_median": 1.0161337182366539,
+      "ours_success_rate": 1.0,
+      "opencv_rot_deg_median": 0.14300837717658726,
+      "opencv_trans_mm_median": 1.034278438571604,
+      "opencv_success_rate": 1.0,
+      "ours_ms": 164.3599125000037,
+      "opencv_ms": 5.274792499903924
+    },
+    {
+      "outlier_ratio": 0.7,
+      "ours_rot_deg_median": 0.243793510283637,
+      "ours_trans_mm_median": 1.163252185306296,
+      "ours_success_rate": 0.9333333333333333,
+      "opencv_rot_deg_median": 0.24379502443896597,
+      "opencv_trans_mm_median": 1.5208288821122853,
+      "opencv_success_rate": 0.9333333333333333,
+      "ours_ms": 1608.784265499935,
+      "opencv_ms": 68.79894149983556
+    }
+  ],
+  "object_localisation_pipeline": [
+    {
+      "depth_sigma_mm": 1.0,
+      "ADD_mm_rgbd_kabsch": 0.49790134810155057,
+      "ADD_mm_pnp": 1.039025379253611,
+      "ADD_mm_rgbd_init_pnp_refine": 1.0390253792541633,
+      "ADD_0.1d_accuracy_rgbd": 1.0,
+      "ADD_0.1d_accuracy_pnp": 1.0,
+      "object_diameter_mm": 246.57656011875906
+    },
+    {
+      "depth_sigma_mm": 3.0,
+      "ADD_mm_rgbd_kabsch": 1.1237533703777614,
+      "ADD_mm_pnp": 1.100179633921896,
+      "ADD_mm_rgbd_init_pnp_refine": 1.100179633922363,
+      "ADD_0.1d_accuracy_rgbd": 1.0,
+      "ADD_0.1d_accuracy_pnp": 1.0,
+      "object_diameter_mm": 246.57656011875906
+    },
+    {
+      "depth_sigma_mm": 6.0,
+      "ADD_mm_rgbd_kabsch": 2.0180895096333242,
+      "ADD_mm_pnp": 1.2571125619759713,
+      "ADD_mm_rgbd_init_pnp_refine": 1.2571125619759744,
+      "ADD_0.1d_accuracy_rgbd": 1.0,
+      "ADD_0.1d_accuracy_pnp": 1.0,
+      "object_diameter_mm": 246.57656011875906
+    }
+  ]
+}

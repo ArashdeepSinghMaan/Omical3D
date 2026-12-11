@@ -1,0 +1,15 @@
+# Visual odometry and bundle adjustment (Module 7)
+initialisation:
+  frame_gap: 5
+  ransac_threshold_px: 2.0
+tracking:
+  pnp_ransac_threshold_px: 4.0
+triangulation:
+  min_views: 2
+  min_parallax_deg: 2.0
+  max_attempts: 3
+bundle_adjustment:
+  robust_loss: huber
+  huber_scale_px: 2.0
+  outlier_gate_px: 20.0
+  max_iterations: 30

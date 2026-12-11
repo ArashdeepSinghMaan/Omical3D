@@ -1,0 +1,244 @@
+{
+  "experiment": "exp04_pointcloud_registration",
+  "generated": "2026-12-11 02:11:35",
+  "icp_basin": [
+    {
+      "init_rot_deg": 5,
+      "point_to_point": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.016502156170936696,
+        "trans_err_m_median": 0.0008920061424747255,
+        "iterations_median": 19.0,
+        "runtime_s": 0.06477148641662704
+      },
+      "point_to_plane": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.012958608722866529,
+        "trans_err_m_median": 0.0006901679048116548,
+        "iterations_median": 7.0,
+        "runtime_s": 0.07418481950007087
+      },
+      "gicp": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.009660654138269071,
+        "trans_err_m_median": 0.00044278576126350244,
+        "iterations_median": 6.0,
+        "runtime_s": 0.19879137983336173
+      }
+    },
+    {
+      "init_rot_deg": 10,
+      "point_to_point": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.012987069229756176,
+        "trans_err_m_median": 0.0008500715689991331,
+        "iterations_median": 22.0,
+        "runtime_s": 0.0801695218333786
+      },
+      "point_to_plane": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.00930021500760098,
+        "trans_err_m_median": 0.00046634551146400923,
+        "iterations_median": 7.0,
+        "runtime_s": 0.05966453391658888
+      },
+      "gicp": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.007176738503126727,
+        "trans_err_m_median": 0.0005091519520348271,
+        "iterations_median": 6.0,
+        "runtime_s": 0.2019966896666574
+      }
+    },
+    {
+      "init_rot_deg": 20,
+      "point_to_point": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.014960808824153116,
+        "trans_err_m_median": 0.0006040821467352727,
+        "iterations_median": 26.0,
+        "runtime_s": 0.1064479266667225
+      },
+      "point_to_plane": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.008453512521771157,
+        "trans_err_m_median": 0.00047895911558612763,
+        "iterations_median": 7.5,
+        "runtime_s": 0.0817618652500111
+      },
+      "gicp": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.008610991718745787,
+        "trans_err_m_median": 0.00039706836988826925,
+        "iterations_median": 7.0,
+        "runtime_s": 0.19303277700002278
+      }
+    },
+    {
+      "init_rot_deg": 30,
+      "point_to_point": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.013118101043018433,
+        "trans_err_m_median": 0.0007759966656569147,
+        "iterations_median": 31.0,
+        "runtime_s": 0.13273353991659556
+      },
+      "point_to_plane": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.010655623562408963,
+        "trans_err_m_median": 0.0005209100813016355,
+        "iterations_median": 8.5,
+        "runtime_s": 0.09071267341676048
+      },
+      "gicp": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.009799703402242349,
+        "trans_err_m_median": 0.0005674748807137583,
+        "iterations_median": 8.0,
+        "runtime_s": 0.22300221999997424
+      }
+    },
+    {
+      "init_rot_deg": 45,
+      "point_to_point": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.00936003101491997,
+        "trans_err_m_median": 0.0007011617603299258,
+        "iterations_median": 33.0,
+        "runtime_s": 0.17294789691660148
+      },
+      "point_to_plane": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.008138867005600467,
+        "trans_err_m_median": 0.0005355419418100671,
+        "iterations_median": 9.5,
+        "runtime_s": 0.07424183491662006
+      },
+      "gicp": {
+        "success_rate": 1.0,
+        "rot_err_deg_median": 0.010012518648102244,
+        "trans_err_m_median": 0.0004347441063751134,
+        "iterations_median": 8.5,
+        "runtime_s": 0.24234866216662945
+      }
+    },
+    {
+      "init_rot_deg": 60,
+      "point_to_point": {
+        "success_rate": 0.6666666666666666,
+        "rot_err_deg_median": 0.010846749404158487,
+        "trans_err_m_median": 0.0008976472843314738,
+        "iterations_median": 36.0,
+        "runtime_s": 0.2627356079166627
+      },
+      "point_to_plane": {
+        "success_rate": 0.75,
+        "rot_err_deg_median": 0.014263769114570833,
+        "trans_err_m_median": 0.0003709902078728637,
+        "iterations_median": 11.0,
+        "runtime_s": 0.09534845383336688
+      },
+      "gicp": {
+        "success_rate": 0.6666666666666666,
+        "rot_err_deg_median": 0.010864902870779541,
+        "trans_err_m_median": 0.00045440838692094,
+        "iterations_median": 10.5,
+        "runtime_s": 0.28227603008341856
+      }
+    }
+  ],
+  "global_registration": [
+    {
+      "init_rot_deg": 115.01147145846853,
+      "global_rot_err_deg": 0.19735669341776005,
+      "global_trans_err_m": 0.03066458663197223,
+      "refined_rot_err_deg": 0.014887084610819093,
+      "refined_trans_err_m": 0.0006151345502812447,
+      "icp_only_rot_err_deg": 90.07330306653337,
+      "correspondences": 497,
+      "inliers": 85,
+      "runtime_s": 0.9800872509999863
+    },
+    {
+      "init_rot_deg": 179.4639537844081,
+      "global_rot_err_deg": 0.2904663493400175,
+      "global_trans_err_m": 0.012739877529003688,
+      "refined_rot_err_deg": 0.004722127645732383,
+      "refined_trans_err_m": 0.00019645504204981432,
+      "icp_only_rot_err_deg": 168.6773331652356,
+      "correspondences": 552,
+      "inliers": 84,
+      "runtime_s": 0.9616169209998588
+    },
+    {
+      "init_rot_deg": 50.93920056508969,
+      "global_rot_err_deg": 0.8599280358678243,
+      "global_trans_err_m": 0.026338570833654016,
+      "refined_rot_err_deg": 0.012679087030749886,
+      "refined_trans_err_m": 0.000365335003604908,
+      "icp_only_rot_err_deg": 90.60348743604628,
+      "correspondences": 523,
+      "inliers": 77,
+      "runtime_s": 1.064963164999881
+    },
+    {
+      "init_rot_deg": 91.74121695549195,
+      "global_rot_err_deg": 0.46537961140278605,
+      "global_trans_err_m": 0.03596429054925851,
+      "refined_rot_err_deg": 0.010899282142409527,
+      "refined_trans_err_m": 0.0006841378959111246,
+      "icp_only_rot_err_deg": 0.010899282008652197,
+      "correspondences": 520,
+      "inliers": 103,
+      "runtime_s": 0.9790683259998332
+    },
+    {
+      "init_rot_deg": 31.9452800816595,
+      "global_rot_err_deg": 0.7455592253759317,
+      "global_trans_err_m": 0.05236201057064784,
+      "refined_rot_err_deg": 0.018675972830597385,
+      "refined_trans_err_m": 0.0006325562094485222,
+      "icp_only_rot_err_deg": 0.01867597279156705,
+      "correspondences": 553,
+      "inliers": 123,
+      "runtime_s": 1.125558799999908
+    },
+    {
+      "init_rot_deg": 157.5634450771971,
+      "global_rot_err_deg": 0.5085034093933103,
+      "global_trans_err_m": 0.022234435435405823,
+      "refined_rot_err_deg": 0.008584137967602604,
+      "refined_trans_err_m": 0.0010841021171227767,
+      "icp_only_rot_err_deg": 90.54935498595407,
+      "correspondences": 517,
+      "inliers": 75,
+      "runtime_s": 0.986803891999898
+    },
+    {
+      "init_rot_deg": 75.15875323877604,
+      "global_rot_err_deg": 0.4819589738048985,
+      "global_trans_err_m": 0.05295840461100376,
+      "refined_rot_err_deg": 0.011752364921708332,
+      "refined_trans_err_m": 0.0006708383177049951,
+      "icp_only_rot_err_deg": 89.5359114315375,
+      "correspondences": 535,
+      "inliers": 89,
+      "runtime_s": 0.9957966520000809
+    },
+    {
+      "init_rot_deg": 70.34383951382773,
+      "global_rot_err_deg": 1.1825793230956934,
+      "global_trans_err_m": 0.05576167287543067,
+      "refined_rot_err_deg": 0.0059118958010819,
+      "refined_trans_err_m": 0.00030207476727143003,
+      "icp_only_rot_err_deg": 90.14953215598223,
+      "correspondences": 487,
+      "inliers": 65,
+      "runtime_s": 1.1274952139997367
+    }
+  ],
+  "global_registration_summary": {
+    "success_rate_global_plus_icp": 1.0,
+    "success_rate_icp_only": 0.25
+  }
+}

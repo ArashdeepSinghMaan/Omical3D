@@ -1,0 +1,17 @@
+# Camera-LiDAR extrinsic calibration (Module 4)
+method: joint_ml             # closed_form | lidar_only | joint_ml | mutual_information
+board:
+  rows: 6
+  cols: 8
+  square_size_m: 0.1
+  width_m: 0.9
+  height_m: 0.7
+noise:
+  corner_sigma_px: 0.3
+  lidar_range_sigma_m: 0.01
+plane_ransac_threshold_m: 0.02
+min_board_poses: 8
+mutual_information:
+  bins: 32
+  rot_steps_deg: [2.0, 1.0, 0.5, 0.25, 0.1, 0.05]
+  trans_steps_m: [0.08, 0.04, 0.02, 0.01, 0.005, 0.0025]

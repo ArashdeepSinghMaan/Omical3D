@@ -1,0 +1,17 @@
+# Camera calibration (Module 1)
+pattern:
+  type: checkerboard        # checkerboard | charuco | apriltag (detection via OpenCV / AprilTag)
+  rows: 7                   # inner corners
+  cols: 10
+  square_size_m: 0.03
+model:
+  distortion: brown_conrady_5   # k1 k2 p1 p2 k3
+  zero_skew: true
+optimisation:
+  max_iterations: 100
+  tolerance: 1.0e-12
+quality_gates:
+  max_reprojection_rms_px: 0.5
+  min_views: 12
+  # boards must reach the image corners; see results/RESULTS.md section 10 (coverage ablation)
+  min_corner_coverage_fraction: 0.8

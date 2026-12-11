@@ -1,0 +1,14 @@
+# Stereo vision (Module 3)
+rectification: fusiello      # rotate both cameras half-way, align x with the baseline
+matcher: sgm                 # bm | sgm
+max_disparity: 64
+bm:
+  block_size: 9
+  uniqueness: 0.05
+sgm:
+  census_radius: 3
+  P1: 10
+  P2: 120
+  paths: 8
+  use_cpp: true              # C++ aggregation kernel in cpp/, falls back to NumPy
+lr_check_tolerance_px: 1.0
